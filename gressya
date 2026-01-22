@@ -1,0 +1,34 @@
+# Kelas Induk (Parent)
+class Hewan:
+    def __init__(self, nama):
+        self.nama = nama
+
+    def info(self):
+        print("Nama hewan:", self.nama)
+
+    def suara(self):
+        print("Hewan mengeluarkan suara")
+
+
+# Kelas Anak (Child) mewarisi dari Hewan
+class Kucing(Hewan):
+    def suara(self):
+        print(self.nama, "berkata: Meong")
+
+
+class Anjing(Hewan):
+    def suara(self):
+        print(self.nama, "berkata: Guk guk")
+
+
+# Program utama
+kucing1 = Kucing("Milo")
+anjing1 = Anjing("Bruno")
+
+kucing1.info()
+kucing1.suara()
+
+print()
+
+anjing1.info()
+anjing1.suara()
